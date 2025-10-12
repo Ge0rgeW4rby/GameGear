@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Gaming Devices Store</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="category.html?type=controller">Controllers</a>
+      <a href="category.html?type=headset">Headsets</a>
+      <a href="category.html?type=keyboard">Keyboards</a>
+      <a href="category.html?type=mouse">Mice</a>
+      <a href="category.html?type=accessory">Accessories</a>
+      <a href="cart.html" class="cart-link">🛒 (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="cart-page">
+    <section id="cart-section">
+      <h2>Your Shopping Cart</h2>
+      <div id="cart-items" class="cart-container"></div>
+
+      <div class="cart-summary">
+        <h3 id="total-price"></h3>
+        <div id="checkout-box"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Gaming Devices Store. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

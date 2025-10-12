@@ -1,40 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>GameGear - Home</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nacon-Style Gaming Store</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
     <h1>GameGear</h1>
     <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="category.html?type=controller">Controllers</a></li>
-        <li><a href="category.html?type=headset">Headsets</a></li>
-        <li><a href="category.html?type=keyboard">Keyboards</a></li>
-        <li><a href="category.html?type=mouse">Mice</a></li>
-        <li><a href="category.html?type=accessory">Accessories</a></li>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="login.html">Login</a></li>
-        <li><a href="cart.html">Cart 🛒 (<span id="cart-count">0</span>)</a></li>
-      </ul>
+      <a href="#" data-category="controller">Controllers</a>
+      <a href="#" data-category="headset">Headsets</a>
+      <a href="#" data-category="keyboard">Keyboards</a>
+      <a href="#" data-category="mouse">Mice</a>
+      <a href="#" data-category="accessory">Accessories</a>
+      <input type="text" id="search-input" placeholder="Search products...">
+      <button id="cart-btn" class="cart-btn">🛒 (<span id="cart-count">0</span>)</button>
     </nav>
   </header>
 
   <main>
-    <input type="text" id="search-input" placeholder="Search products..." />
-    <section class="products" id="product-list">
-      <!-- Product cards go here -->
-    </section>
+    <section id="product-list" class="product-list"></section>
   </main>
 
-  <footer>
-    <p>&copy; 2025 GameGear</p>
-  </footer>
+  <!-- Slide-out Cart -->
+  <aside id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="close-cart">×</button>
+    </div>
+    <div id="cart-items"></div>
+    <div id="total-price" class="cart-total"></div>
+    <button id="checkout-btn" class="checkout-btn">Checkout</button>
+  </aside>
+
+  <div id="overlay" class="overlay"></div>
 
   <script src="script.js"></script>
 </body>
